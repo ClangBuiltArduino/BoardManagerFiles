@@ -116,7 +116,7 @@
             {
               "packager": "ClangBuiltArduinoNightly",
               "name": "cba-llvmgold",
-              "version": "nightly-28112026"
+              "version": "nightly-29112026"
             },
             {
               "packager": "arduino",
@@ -216,7 +216,7 @@
         },
         {
           "name": "cba-llvmgold",
-          "version": "nightly-28112026",
+          "version": "nightly-29112026",
           "systems": [
             {
               "size": "42176559",
@@ -240,8 +240,8 @@
               "host": "i686-mingw32"
             },
             {
-              "size": "21093512",
-              "checksum": "SHA-256:be36f2b89bbc9431e0be201a94a30e6f199ed8fbabdec19a091cf940813fd0a7",
+              "size": "21093871",
+              "checksum": "SHA-256:95974644874c579434e8875cb8b2ed8f703379f04c05d89bdfad793d558b6126",
               "archiveFileName": "cba-llvm-gold-nightly-x86_64-darwin.tar.gz",
               "url": "https://github.com/ClangBuiltArduino/tc-build/releases/download/nightly/cba-llvm-gold-nightly-x86_64-darwin.tar.gz",
               "host": "x86_64-apple-darwin12"
@@ -274,8 +274,8 @@
               "host": "i686-mingw32"
             },
             {
-              "size": "73457658",
-              "checksum": "SHA-256:7e6a0574300381a68435b773013d03012029fa21d931477bd31156e7779ad694",
+              "size": "73461792",
+              "checksum": "SHA-256:c528b3b99217348a52a35b9e4ee3e5226e0b37b3abc7cfe4e1ea6f4bd97e10ef",
               "archiveFileName": "cba-llvm-nightly-x86_64-darwin.tar.gz",
               "url": "https://github.com/ClangBuiltArduino/tc-build/releases/download/nightly/cba-llvm-nightly-x86_64-darwin.tar.gz",
               "host": "x86_64-apple-darwin12"

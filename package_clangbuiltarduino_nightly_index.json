@@ -101,12 +101,12 @@
             {
               "packager": "ClangBuiltArduinoNightly",
               "name": "cba-llvm",
-              "version": "nightly-25122026"
+              "version": "nightly-26122026"
             },
             {
               "packager": "ClangBuiltArduinoNightly",
               "name": "cba-avr-sysroot",
-              "version": "nightly-25122026"
+              "version": "nightly-26122026"
             },
             {
               "packager": "ClangBuiltArduinoNightly",
@@ -168,46 +168,46 @@
         },
         {
           "name": "cba-avr-sysroot",
-          "version": "nightly-25122026",
+          "version": "nightly-26122026",
           "systems": [
             {
-              "size": "72750361",
-              "checksum": "SHA-256:c95ebe9fa14b5964e9fec7365544e0e0c723387537a560dc63298bc4cecfe487",
+              "size": "72748578",
+              "checksum": "SHA-256:c2060c4fc079e5d7d8e047ee76e30751d418d043867b0084ac02e93c0e1f09e6",
               "archiveFileName": "cba-sysroot-avr-nightly-any.tar.gz",
               "url": "https://github.com/ClangBuiltArduino/tc-build/releases/download/nightly/cba-sysroot-avr-nightly-any.tar.gz",
               "host": "arm-linux-gnueabihf"
             },
             {
-              "size": "72750361",
-              "checksum": "SHA-256:c95ebe9fa14b5964e9fec7365544e0e0c723387537a560dc63298bc4cecfe487",
+              "size": "72748578",
+              "checksum": "SHA-256:c2060c4fc079e5d7d8e047ee76e30751d418d043867b0084ac02e93c0e1f09e6",
               "archiveFileName": "cba-sysroot-avr-nightly-any.tar.gz",
               "url": "https://github.com/ClangBuiltArduino/tc-build/releases/download/nightly/cba-sysroot-avr-nightly-any.tar.gz",
               "host": "aarch64-linux-gnu"
             },
             {
-              "size": "72750361",
-              "checksum": "SHA-256:c95ebe9fa14b5964e9fec7365544e0e0c723387537a560dc63298bc4cecfe487",
+              "size": "72748578",
+              "checksum": "SHA-256:c2060c4fc079e5d7d8e047ee76e30751d418d043867b0084ac02e93c0e1f09e6",
               "archiveFileName": "cba-sysroot-avr-nightly-any.tar.gz",
               "url": "https://github.com/ClangBuiltArduino/tc-build/releases/download/nightly/cba-sysroot-avr-nightly-any.tar.gz",
               "host": "x86_64-apple-darwin12"
             },
             {
-              "size": "72750361",
-              "checksum": "SHA-256:c95ebe9fa14b5964e9fec7365544e0e0c723387537a560dc63298bc4cecfe487",
+              "size": "72748578",
+              "checksum": "SHA-256:c2060c4fc079e5d7d8e047ee76e30751d418d043867b0084ac02e93c0e1f09e6",
               "archiveFileName": "cba-sysroot-avr-nightly-any.tar.gz",
               "url": "https://github.com/ClangBuiltArduino/tc-build/releases/download/nightly/cba-sysroot-avr-nightly-any.tar.gz",
               "host": "x86_64-linux-gnu"
             },
             {
-              "size": "72750361",
-              "checksum": "SHA-256:c95ebe9fa14b5964e9fec7365544e0e0c723387537a560dc63298bc4cecfe487",
+              "size": "72748578",
+              "checksum": "SHA-256:c2060c4fc079e5d7d8e047ee76e30751d418d043867b0084ac02e93c0e1f09e6",
               "archiveFileName": "cba-sysroot-avr-nightly-any.tar.gz",
               "url": "https://github.com/ClangBuiltArduino/tc-build/releases/download/nightly/cba-sysroot-avr-nightly-any.tar.gz",
               "host": "i686-linux-gnu"
             },
             {
-              "size": "72750361",
-              "checksum": "SHA-256:c95ebe9fa14b5964e9fec7365544e0e0c723387537a560dc63298bc4cecfe487",
+              "size": "72748578",
+              "checksum": "SHA-256:c2060c4fc079e5d7d8e047ee76e30751d418d043867b0084ac02e93c0e1f09e6",
               "archiveFileName": "cba-sysroot-avr-nightly-any.tar.gz",
               "url": "https://github.com/ClangBuiltArduino/tc-build/releases/download/nightly/cba-sysroot-avr-nightly-any.tar.gz",
               "host": "i686-mingw32"
@@ -250,18 +250,18 @@
         },
         {
           "name": "cba-llvm",
-          "version": "nightly-25122026",
+          "version": "nightly-26122026",
           "systems": [
             {
-              "size": "46664529",
-              "checksum": "SHA-256:28483e953bbb9d494417cfe9ec8210e18c0eefe25ece2241d3b5e403588e9916",
+              "size": "46667453",
+              "checksum": "SHA-256:efa755e2d75229f88649b0bd42678798eddb3b82e7ab88f3a281e1ab19787531",
               "archiveFileName": "cba-llvm-nightly-amd64-linux.tar.gz",
               "url": "https://github.com/ClangBuiltArduino/tc-build/releases/download/nightly/cba-llvm-nightly-amd64-linux.tar.gz",
               "host": "x86_64-linux-gnu"
             },
             {
-              "size": "44717776",
-              "checksum": "SHA-256:8651dc6b359b8f8abad6b8fde3575569432b863329467e92320e8ce554fcd7fc",
+              "size": "44722207",
+              "checksum": "SHA-256:fbb59d99e016f03109ae97a3d4bf44d2fab93dc3e94fdb9a1686f1d5f0a8c95c",
               "archiveFileName": "cba-llvm-nightly-aarch64-linux.tar.gz",
               "url": "https://github.com/ClangBuiltArduino/tc-build/releases/download/nightly/cba-llvm-nightly-aarch64-linux.tar.gz",
               "host": "aarch64-linux-gnu"
